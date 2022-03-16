@@ -1,1 +1,2 @@
 # How I did it
+This app was created using MIT App Inventor's design and blocks. After uploading images that were under the creative commons license, I added two buttons, a large blank label to separate each button from top to bottom, and then I used the block portion to change the image depending on which button is pressed.
