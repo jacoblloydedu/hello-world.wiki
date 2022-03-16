@@ -3,4 +3,4 @@
 
 [How to use it](https://github.com/jacoblloydedu/hello-world/wiki/How-to-use-it)
 
-[How I did it]
+[How I did it](https://github.com/jacoblloydedu/hello-world/wiki/How-I-did-it)
